@@ -1,0 +1,39 @@
+# ---- Secrets ----
+.env
+secrets.yaml
+*.key
+
+# ---- Virtual environments ----
+venv/
+venv1/
+.venv/
+
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+
+# ---- OS ----
+.DS_Store
+Thumbs.db
+
+# ---- Vendored / build artifacts (clone & build separately) ----
+whisper.cpp/
+
+# ---- Downloaded models, binaries, caches ----
+models/
+tts_models/
+*.onnx
+*.bin
+*.gguf
+*.tar.gz
+*.npz
+
+# ---- Runtime data ----
+*.log
+*.wav
+*.mp3
+*.m4a
+*.flac
+*.ogg

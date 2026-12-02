@@ -1,0 +1,11 @@
+sentence-transformers>=3.0
+scikit-learn>=1.5
+numpy>=1.26
+requests>=2.32
+yt-dlp>=2024.0
+sounddevice>=0.5
+soundfile>=0.12
+huggingface-hub>=0.25
+curl_cffi>=0.5.10
+pywebrtc-audio>=0.2; platform_system == "Darwin"
+openwakeword>=0.6; platform_system != "Linux"

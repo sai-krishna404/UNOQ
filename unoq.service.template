@@ -1,0 +1,19 @@
+[Unit]
+Description=UNO Q Voice Assistant (board-local audio)
+After=network-online.target sound.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+WorkingDirectory={{REMOTE_DIR}}
+EnvironmentFile=-{{REMOTE_DIR}}/.env
+Environment=PATH={{REMOTE_DIR}}/venv/bin:/usr/local/bin:/usr/bin:/bin
+Environment=PYTHONUNBUFFERED=1
+ExecStart={{REMOTE_DIR}}/venv/bin/python -u {{REMOTE_DIR}}/brain.py
+Restart=always
+RestartSec=3
+# On UNO Q the default SSH user is root (Yocto).
+User={{SERVICE_USER}}
+
+[Install]
+WantedBy=multi-user.target
