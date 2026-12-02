@@ -106,4 +106,8 @@ The board runs Yocto Linux; the default SSH user is `root`.
 
 This syncs the source to `/opt/uno`, installs `unoq.service`, and starts it on boot. Logs: `journalctl -u unoq.service -f`.
 
+## License
+
+Released under the [MIT License](LICENSE).
+
 
